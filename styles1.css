@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #111827;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER */
+.header {
+    background-color: #9b6be8;
+    color: white;
+    padding: 18px 55px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    padding: 35px 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-texto span {
+    color: #9b6be8;
+}
+
+.hero-texto p {
+    color: #6b7280;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    max-width: 430px;
+}
+
+.botones {
+    display: flex;
+    gap: 18px;
+}
+
+.botones a {
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-principal {
+    background-color: #9b6be8;
+    color: white;
+}
+
+.btn-secundario {
+    border: 2px solid #9b6be8;
+    color: #9b6be8;
+}
+
+.hero-imagen {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+}
+
+.hero-imagen img {
+    width: 100%;
+    max-width: 470px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* BENEFICIOS */
+.beneficios {
+    background-color: #f2eafd;
+    padding: 25px 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.beneficio {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icono {
+    width: 55px;
+    height: 55px;
+    background-color: #d9c3fa;
+    border-radius: 50%;
+    font-size: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.beneficio h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.beneficio p {
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.4;
+}
+
+/* PRODUCTOS */
+.productos {
+    padding: 35px 70px;
+    text-align: center;
+}
+
+.productos h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.linea {
+    width: 55px;
+    height: 3px;
+    background-color: #9b6be8;
+    margin: 0 auto 30px auto;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.card-info strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.card-info p {
+    font-size: 13px;
+    color: #374151;
+    line-height: 1.4;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #111827;
+    color: white;
+    padding: 25px 55px;
+    font-size: 13px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.redes {
+    display: flex;
+    gap: 25px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero,
+    .beneficios,
+    .tarjetas,
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .beneficio {
+        justify-content: center;
+    }
+
+    .hero-texto p {
+        margin: 0 auto 25px auto;
+    }
+
+    .botones {
+        justify-content: center;
+    }
+}
